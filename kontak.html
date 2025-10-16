@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak Saya</title>
+</head>
+<body>
+
+    <header>
+        <h2>Kontak Saya</h2>
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="kumpulanResep.html">Kumpulan Resep</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <section id="info-kontak">
+            <h3>Informasi Kontak</h3>
+            <p>Anda bisa menghubungi saya melalui nomor telepon atau email di bawah ini.</p>
+            <ul>
+                <li>Telepon: 08123456789</li>
+                <li>Email: email@gmail.com</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section id="form-kontak">
+            <h3>Kirim Pesan</h3>
+            <p>Atau, silakan isi formulir di bawah ini untuk mengirimkan pesan, kritik, atau saran.</p>
+            <form action="">
+            <table border="1">
+                <tr>
+                    <td><label for="nama">Nama Lengkap</label></td>
+                    <td><input type="text" id="nama" name="nama" required></td>
+                </tr>
+                <tr>
+                    <td><label for="nim">NIM</label></td>
+                    <td><input type="number" id="nim" name="nim" required></td>
+                </tr>
+                <tr>
+                    <td>Jenis Kelamin</td>
+                    <td>
+                        <input type="radio" id="pria" name="jenis_kelamin" value="Pria">
+                        <label for="pria">Pria</label><br>
+                        <input type="radio" id="wanita" name="jenis_kelamin" value="Wanita">
+                        <label for="wanita">Wanita</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Masakan Favorit</td>
+                    <td>
+                        <input type="checkbox" id="Appetizer" name="genre-favorit" value="Appetizer">
+                        <label for="Appetizer">Appetizer</label>
+                        <input type="checkbox" id="Main-Course" name="genre-favorit" value="Main-Course">
+                        <label for="Main-Course">Main Course</label>
+                        <input type="checkbox" id="Dessert" name="genre-favorit" value="Dessert">
+                        <label for="Dessert">Dessert</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="berlanggannan">Berlanggannan</label></td>
+                    <td>
+                        <select name="berlanggannan" id="berlanggannan">
+                            <option value="ya">Ya</option>
+                            <option value="tidak">Tidak</option>
+                            <option value="gratisaja">Gratis Aja</option>
+                            <option value="kapankapan">Kapan Kapan</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+            <input type="submit" value="Kirim">
+            <input type="reset" value="Reset">
+        </form>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2025 Chef Arvin, Semua Hak Cipta Dilindungi</p>
+        <p>
+            <a href="/privacy">Kebijakan Privasi</a> |
+            <a href="/terms">Ketentuan Layanan</a>
+        </p>
+    </footer>
+
+</body>
+</html>
